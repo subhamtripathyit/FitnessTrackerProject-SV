@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FitTrack — Premium Fitness Tracker</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="page-transition">
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">FIT<span>TRACK</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="workouts.html">Workouts</a></li>
+          <li><a href="progress.html">Progress</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+        <a href="login.html" class="btn btn-primary nav-cta">Login</a>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-visual">
+      <div class="hero-ring"></div>
+      <div class="hero-ring"></div>
+      <div class="hero-ring"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="badge">🔥 Your Elite Fitness Hub</span>
+        <h1>
+          Forge Your<br>
+          <span class="line-accent">Strongest</span><br>
+          Self.
+        </h1>
+        <p>Track every rep, celebrate every PR, and crush your goals with FitTrack — the futuristic fitness companion built for champions.</p>
+        <div class="hero-btns">
+          <a href="workouts.html" class="btn btn-primary">🚀 Start Tracking</a>
+          <a href="dashboard.html" class="btn btn-outline">📊 View Dashboard</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat-item">
+            <div class="number" data-target="10000">0</div>
+            <div class="label">Active Athletes</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="number" data-target="500000">0</div>
+            <div class="label">Workouts Logged</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="number" data-target="98">0</div>
+            <div class="label">% Satisfaction</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DASHBOARD STATS -->
+  <section class="section" id="stats">
+    <div class="container">
+      <span class="badge">📈 Live Stats</span>
+      <h2 class="section-title">Your Dashboard</h2>
+      <p class="section-subtitle">Everything you need to stay on track, at a glance.</p>
+      <div class="stats-grid">
+        <div class="stat-card pulse">
+          <span class="stat-icon">🔥</span>
+          <div class="stat-value" data-target="21">0</div>
+          <div class="stat-label">Day Streak</div>
+          <span class="stat-change">+3 days</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">⚡</span>
+          <div class="stat-value" data-target="3420">0</div>
+          <div class="stat-label">Calories Burned</div>
+          <span class="stat-change">This week</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🏋️</span>
+          <div class="stat-value" data-target="148">0</div>
+          <div class="stat-label">Total Workouts</div>
+          <span class="stat-change">All time</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🏆</span>
+          <div class="stat-value">PR</div>
+          <div class="stat-label">Bench: 120kg</div>
+          <span class="stat-change">New PR! 🎉</span>
+        </div>
+      </div>
+
+      <!-- Weekly Progress -->
+      <h3 style="margin:40px 0 16px; font-size:1.1rem; font-weight:600;">Weekly Activity</h3>
+      <div class="weekly-grid" id="weeklyGrid"></div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features" style="background: linear-gradient(180deg, transparent, rgba(0,245,160,0.02), transparent);">
+    <div class="container">
+      <span class="badge">⚙️ Features</span>
+      <h2 class="section-title">Built for Champions</h2>
+      <p class="section-subtitle">Everything you need to dominate your fitness journey.</p>
+      <div class="features-grid">
+        <div class="feature-card float">
+          <div class="feature-icon">🏆</div>
+          <h3>PR Tracking</h3>
+          <p>Automatically detect and celebrate new personal records with animated milestones and achievement badges.</p>
+        </div>
+        <div class="feature-card float" style="animation-delay:0.5s">
+          <div class="feature-icon">🤖</div>
+          <h3>AI Suggestions</h3>
+          <p>Smart AI analyzes your patterns and recommends optimized workouts tailored specifically to your goals.</p>
+        </div>
+        <div class="feature-card float" style="animation-delay:1s">
+          <div class="feature-icon">📊</div>
+          <h3>Workout Analytics</h3>
+          <p>Deep dive into volume, intensity, and frequency trends with beautiful interactive charts and insights.</p>
+        </div>
+        <div class="feature-card float" style="animation-delay:1.5s">
+          <div class="feature-icon">📈</div>
+          <h3>Progress Monitoring</h3>
+          <p>Visual progress bars and timelines keep you motivated as you see your strength grow over weeks and months.</p>
+        </div>
+        <div class="feature-card float" style="animation-delay:0.3s">
+          <div class="feature-icon">🔥</div>
+          <h3>Streak System</h3>
+          <p>Gamified consistency tracking with daily streaks, rewards, and social challenges to keep you accountable.</p>
+        </div>
+        <div class="feature-card float" style="animation-delay:0.8s">
+          <div class="feature-icon">📱</div>
+          <h3>Mobile First</h3>
+          <p>Access your full workout history and log sets anywhere, anytime with a seamless cross-device experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOTIVATION QUOTES -->
+  <section class="section motivation-section" id="motivation">
+    <div class="container">
+      <span class="badge">💬 Daily Fuel</span>
+      <h2 class="section-title">Stay Motivated</h2>
+      <p class="section-subtitle">Words that push you further.</p>
+      <div class="quote-box glass-card">
+        <div class="quote-text" id="quoteText">Loading your dose of motivation...</div>
+        <div class="quote-author" id="quoteAuthor"></div>
+        <div class="quote-dots" id="quoteDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">FITTRACK</span>
+          <p>The most advanced fitness tracking platform for athletes who demand results. Built by gym rats, for gym rats.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" title="Instagram">📸</a>
+            <a href="#" class="social-link" title="Twitter">🐦</a>
+            <a href="#" class="social-link" title="YouTube">▶️</a>
+            <a href="#" class="social-link" title="Discord">💬</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="workouts.html">Log Workout</a>
+          <a href="progress.html">Progress</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="#">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:hello@fittrack.app">hello@fittrack.app</a>
+          <a href="#">Support</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 FitTrack. All rights reserved. Built for champions. 💪</p>
+        <p>Made with ❤️ & 🏋️ by the FitTrack Team</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

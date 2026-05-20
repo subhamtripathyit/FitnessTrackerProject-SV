@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FitTrack — Progress</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="page-transition">
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">FIT<span>TRACK</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="workouts.html">Workouts</a></li>
+          <li><a href="progress.html" class="active">Progress</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+        <a href="login.html" class="btn btn-primary nav-cta">Login</a>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO MINI -->
+  <section style="padding:130px 0 60px; background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(0,217,245,0.06) 0%, transparent 60%);">
+    <div class="container">
+      <span class="badge">📈 Progress</span>
+      <h1 class="section-title">Your Progress</h1>
+      <p class="section-subtitle">Watch your strength grow. Every session counts.</p>
+    </div>
+  </section>
+
+  <!-- STRENGTH PROGRESS CARDS -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <h3 style="font-size:1.2rem; font-weight:700; margin-bottom:24px;">💪 Strength Progress</h3>
+      <div class="progress-grid">
+        <div class="progress-card glass-card">
+          <h4>Bench Press</h4>
+          <p class="sub">Chest | Upper Body Push</p>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-label"><span>Current</span><span>120 kg</span></div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:0" data-width="80%"></div></div>
+          </div>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-label"><span>Goal</span><span>150 kg</span></div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:0; background: linear-gradient(90deg,var(--accent2),var(--accent));" data-width="60%"></div></div>
+          </div>
+          <div style="margin-top:16px; display:flex; gap:10px;">
+            <span class="tag">🏆 PR: 120kg</span>
+            <span class="tag blue">+15kg this month</span>
+          </div>
+        </div>
+
+        <div class="progress-card glass-card">
+          <h4>Squat</h4>
+          <p class="sub">Legs | Lower Body</p>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-label"><span>Current</span><span>140 kg</span></div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:0" data-width="70%"></div></div>
+          </div>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-label"><span>Goal</span><span>200 kg</span></div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:0; background: linear-gradient(90deg,var(--accent3),var(--accent2));" data-width="50%"></div></div>
+          </div>
+          <div style="margin-top:16px; display:flex; gap:10px;">
+            <span class="tag">🏆 PR: 140kg</span>
+            <span class="tag pink">+20kg this month</span>
+          </div>
+        </div>
+
+        <div class="progress-card glass-card">
+          <h4>Deadlift</h4>
+          <p class="sub">Back | Full Body Pull</p>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-label"><span>Current</span><span>180 kg</span></div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:0" data-width="90%"></div></div>
+          </div>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-label"><span>Goal</span><span>200 kg</span></div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:0; background: linear-gradient(90deg,#f5a000,var(--accent));" data-width="85%"></div></div>
+          </div>
+          <div style="margin-top:16px; display:flex; gap:10px;">
+            <span class="tag">🏆 PR: 180kg</span>
+            <span class="tag">+10kg this month</span>
+          </div>
+        </div>
+
+        <div class="progress-card glass-card">
+          <h4>Overhead Press</h4>
+          <p class="sub">Shoulders | Push</p>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-label"><span>Current</span><span>80 kg</span></div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:0" data-width="65%"></div></div>
+          </div>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-label"><span>Goal</span><span>100 kg</span></div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:0; background: linear-gradient(90deg,var(--accent2),var(--accent3));" data-width="55%"></div></div>
+          </div>
+          <div style="margin-top:16px; display:flex; gap:10px;">
+            <span class="tag">🏆 PR: 80kg</span>
+            <span class="tag blue">+5kg this month</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHART SECTION -->
+      <hr class="divider"/>
+      <h3 style="font-size:1.2rem; font-weight:700; margin-bottom:24px;">📊 Volume Chart — Last 7 Days</h3>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px;">
+        <div class="glass-card" style="padding:28px;">
+          <h4 style="margin-bottom:6px; font-size:1rem;">Workout Volume (tons)</h4>
+          <p class="text-muted" style="font-size:0.8rem; margin-bottom:16px;">Total volume lifted per day</p>
+          <div class="chart-wrap" id="volumeChart"></div>
+        </div>
+        <div class="glass-card" style="padding:28px;">
+          <h4 style="margin-bottom:6px; font-size:1rem;">Consistency Score</h4>
+          <p class="text-muted" style="font-size:0.8rem; margin-bottom:20px;">Days trained this month</p>
+          <div style="text-align:center; margin:10px 0;">
+            <div style="font-family:'Orbitron',sans-serif; font-size:3rem; font-weight:900; background:var(--gradient-main); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">87%</div>
+            <div class="text-muted" style="font-size:0.85rem;">Consistency this month</div>
+          </div>
+          <div class="progress-bar-bg" style="margin-top:16px; height:12px;">
+            <div class="progress-bar-fill" data-width="87%" style="width:0; height:100%;"></div>
+          </div>
+          <div style="display:flex; justify-content:space-between; margin-top:12px; font-size:0.78rem; color:var(--text-secondary);">
+            <span>0%</span><span>Target: 90%</span><span>100%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- WORKOUT LOG COUNT from localStorage -->
+      <hr class="divider"/>
+      <h3 style="font-size:1.2rem; font-weight:700; margin-bottom:24px;">🗓️ Your Logged Workouts</h3>
+      <div id="progressHistory" class="history-list"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="border:none; padding:20px 0;">
+        <p>© 2025 FitTrack. All rights reserved. 💪</p>
+        <div style="display:flex; gap:20px;">
+          <a href="index.html" style="color:var(--text-secondary);text-decoration:none;font-size:0.82rem;">Home</a>
+          <a href="workouts.html" style="color:var(--text-secondary);text-decoration:none;font-size:0.82rem;">Workouts</a>
+          <a href="dashboard.html" style="color:var(--text-secondary);text-decoration:none;font-size:0.82rem;">Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    // Build volume chart
+    const days = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+    const vols = [3.2, 0, 4.8, 3.5, 5.1, 0, 6.2];
+    const maxV = Math.max(...vols);
+    const chartWrap = document.getElementById('volumeChart');
+    days.forEach((d,i) => {
+      const h = vols[i] ? Math.round((vols[i]/maxV)*100) : 6;
+      chartWrap.innerHTML += `
+        <div class="chart-bar-group">
+          <div class="chart-bar" style="height:${h}px; opacity:${vols[i]?1:0.2};" title="${vols[i]} tons"></div>
+          <span class="chart-bar-label">${d}</span>
+        </div>`;
+    });
+
+    // Show logged workouts on progress page
+    const workouts = JSON.parse(localStorage.getItem('fittrack_workouts') || '[]');
+    const ph = document.getElementById('progressHistory');
+    if (workouts.length === 0) {
+      ph.innerHTML = `<div class="empty-state"><div class="icon">📊</div><p>No workouts logged yet.<br><a href="workouts.html" style="color:var(--accent);">Start logging now!</a></p></div>`;
+    } else {
+      ph.innerHTML = workouts.slice().reverse().map(w => `
+        <div class="history-item">
+          <div class="history-item-left">
+            <div class="history-item-icon">🏋️</div>
+            <div>
+              <div class="history-item-name">${w.name}</div>
+              <div class="history-item-meta">${w.category} · ${w.date}</div>
+            </div>
+          </div>
+          <div class="history-item-right">
+            <div class="history-item-stat"><div class="val">${w.sets}</div><div class="key">Sets</div></div>
+            <div class="history-item-stat"><div class="val">${w.reps}</div><div class="key">Reps</div></div>
+            <div class="history-item-stat"><div class="val">${w.weight}kg</div><div class="key">Weight</div></div>
+          </div>
+        </div>`).join('');
+    }
+  </script>
+</body>
+</html>

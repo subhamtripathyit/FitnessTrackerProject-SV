@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FitTrack — Login</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="page-transition">
+
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">FIT<span>TRACK</span></a>
+        <div></div>
+        <a href="index.html" class="btn btn-outline" style="padding:10px 22px; font-size:0.85rem;">← Back to Home</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="auth-page">
+    <div class="auth-bg"></div>
+    <!-- decorative rings -->
+    <div style="position:absolute; width:600px; height:600px; border-radius:50%; border:1px solid rgba(0,245,160,0.05); top:50%; left:50%; transform:translate(-50%,-50%); pointer-events:none;"></div>
+    <div style="position:absolute; width:800px; height:800px; border-radius:50%; border:1px solid rgba(0,217,245,0.04); top:50%; left:50%; transform:translate(-50%,-50%); pointer-events:none;"></div>
+
+    <div class="auth-card">
+      <div class="badge" style="margin-bottom:16px;">🏋️ Welcome Back</div>
+      <h2>Sign In</h2>
+      <p class="sub">Access your fitness dashboard and track your gains.</p>
+
+      <!-- TABS -->
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="loginTab" onclick="switchTab('login')">Login</button>
+        <button class="auth-tab" id="signupTab" onclick="switchTab('signup')">Sign Up</button>
+      </div>
+
+      <!-- LOGIN FORM -->
+      <div id="loginForm">
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="loginEmail" placeholder="you@email.com"/>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="loginPassword" placeholder="••••••••"/>
+        </div>
+        <div style="display:flex; justify-content:flex-end; margin-bottom:24px;">
+          <a href="#" style="color:var(--accent); font-size:0.82rem; text-decoration:none;">Forgot password?</a>
+        </div>
+        <button class="btn-add-workout" onclick="handleLogin()">🚀 Login to FitTrack</button>
+        <div class="auth-divider" style="margin:24px 0;">or continue with</div>
+        <div class="social-auth">
+          <button class="social-auth-btn">🌐 Google</button>
+          <button class="social-auth-btn">🍎 Apple</button>
+        </div>
+        <p class="auth-footer">Don't have an account? <a href="#" onclick="switchTab('signup')">Sign up free</a></p>
+      </div>
+
+      <!-- SIGNUP FORM -->
+      <div id="signupForm" style="display:none;">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="John"/>
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Doe"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="you@email.com"/>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" placeholder="Min. 8 characters"/>
+        </div>
+        <div class="form-group">
+          <label>Fitness Goal</label>
+          <select style="width:100%; padding:14px 18px; background:rgba(255,255,255,0.04); border:1px solid var(--glass-border); border-radius:10px; color:var(--text-primary); font-family:'Poppins',sans-serif; font-size:0.95rem; outline:none;">
+            <option>Build Muscle</option>
+            <option>Lose Weight</option>
+            <option>Increase Strength</option>
+            <option>Improve Endurance</option>
+            <option>General Fitness</option>
+          </select>
+        </div>
+        <button class="btn-add-workout" onclick="handleSignup()">🏆 Create Account</button>
+        <p class="auth-footer">Already have an account? <a href="#" onclick="switchTab('login')">Login</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">✅ Welcome back!</div>
+  <script src="app.js"></script>
+  <script>
+    function switchTab(tab) {
+      document.getElementById('loginTab').classList.toggle('active', tab === 'login');
+      document.getElementById('signupTab').classList.toggle('active', tab === 'signup');
+      document.getElementById('loginForm').style.display = tab === 'login' ? 'block' : 'none';
+      document.getElementById('signupForm').style.display = tab === 'signup' ? 'block' : 'none';
+    }
+
+    function handleLogin() {
+      const email = document.getElementById('loginEmail').value;
+      const pass = document.getElementById('loginPassword').value;
+      if (!email || !pass) { showToast('⚠️ Please fill in all fields', 'warning'); return; }
+      showToast('✅ Login successful! Redirecting...');
+      setTimeout(() => window.location.href = 'dashboard.html', 1500);
+    }
+
+    function handleSignup() {
+      showToast('🎉 Account created! Welcome to FitTrack!');
+      setTimeout(() => window.location.href = 'dashboard.html', 1500);
+    }
+  </script>
+</body>
+</html>

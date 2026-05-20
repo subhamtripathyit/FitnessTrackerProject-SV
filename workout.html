@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FitTrack — Log Workouts</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="page-transition">
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">FIT<span>TRACK</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="workouts.html" class="active">Workouts</a></li>
+          <li><a href="progress.html">Progress</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+        <a href="login.html" class="btn btn-primary nav-cta">Login</a>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO MINI -->
+  <section style="padding: 130px 0 60px; background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(0,245,160,0.06) 0%, transparent 60%);">
+    <div class="container">
+      <span class="badge">🏋️ Workout Logger</span>
+      <h1 class="section-title">Log Your Workout</h1>
+      <p class="section-subtitle">Track every set, rep, and weight. Build the body you want.</p>
+    </div>
+  </section>
+
+  <!-- WORKOUT LOGGING -->
+  <section class="section" style="padding-top:0;" id="log">
+    <div class="container">
+      <div class="workout-form-wrap">
+
+        <!-- FORM -->
+        <div class="form-card">
+          <h3>➕ Add New Exercise</h3>
+          <div class="quick-exercises">
+            <h4>Quick Add</h4>
+            <div class="quick-tags">
+              <span class="quick-tag" onclick="quickFill('Bench Press')">Bench Press</span>
+              <span class="quick-tag" onclick="quickFill('Squat')">Squat</span>
+              <span class="quick-tag" onclick="quickFill('Deadlift')">Deadlift</span>
+              <span class="quick-tag" onclick="quickFill('Pull Up')">Pull Up</span>
+              <span class="quick-tag" onclick="quickFill('Overhead Press')">OHP</span>
+              <span class="quick-tag" onclick="quickFill('Barbell Row')">Barbell Row</span>
+              <span class="quick-tag" onclick="quickFill('Bicep Curl')">Bicep Curl</span>
+              <span class="quick-tag" onclick="quickFill('Tricep Dip')">Tricep Dip</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Exercise Name</label>
+            <input type="text" id="exerciseName" placeholder="e.g. Bench Press"/>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Sets</label>
+              <input type="number" id="sets" placeholder="e.g. 4" min="1"/>
+            </div>
+            <div class="form-group">
+              <label>Reps</label>
+              <input type="number" id="reps" placeholder="e.g. 8" min="1"/>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Weight (kg)</label>
+              <input type="number" id="weight" placeholder="e.g. 80" min="0"/>
+            </div>
+            <div class="form-group">
+              <label>Category</label>
+              <select id="category">
+                <option value="Chest">Chest</option>
+                <option value="Back">Back</option>
+                <option value="Legs">Legs</option>
+                <option value="Shoulders">Shoulders</option>
+                <option value="Arms">Arms</option>
+                <option value="Core">Core</option>
+                <option value="Cardio">Cardio</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Notes (optional)</label>
+            <input type="text" id="notes" placeholder="e.g. Felt strong today!"/>
+          </div>
+          <button class="btn-add-workout" onclick="addWorkout()">🚀 Add Workout</button>
+        </div>
+
+        <!-- HISTORY PANEL -->
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+            <h3 style="font-size:1.2rem; font-weight:700;">📋 Today's Session</h3>
+            <button class="btn btn-outline" onclick="clearAll()" style="padding:8px 18px; font-size:0.82rem;">Clear All</button>
+          </div>
+          <div id="workoutHistory" class="history-list">
+            <div class="empty-state">
+              <div class="icon">🏋️</div>
+              <p>No workouts yet today.<br>Add your first exercise!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL HISTORY -->
+  <section class="section" style="padding-top:0; border-top: 1px solid var(--glass-border);">
+    <div class="container">
+      <span class="badge">📅 History</span>
+      <h2 class="section-title">Workout History</h2>
+      <p class="section-subtitle">Every session you've ever crushed.</p>
+      <div id="allHistory" class="history-list">
+        <div class="empty-state">
+          <div class="icon">📅</div>
+          <p>Your history will appear here.<br>Start logging workouts above!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="border:none; padding:20px 0;">
+        <p>© 2025 FitTrack. All rights reserved. 💪</p>
+        <div style="display:flex; gap:20px;">
+          <a href="index.html" style="color:var(--text-secondary); text-decoration:none; font-size:0.82rem;">Home</a>
+          <a href="progress.html" style="color:var(--text-secondary); text-decoration:none; font-size:0.82rem;">Progress</a>
+          <a href="dashboard.html" style="color:var(--text-secondary); text-decoration:none; font-size:0.82rem;">Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">✅ Workout added!</div>
+  <script src="app.js"></script>
+  <script>
+    function quickFill(name) {
+      document.getElementById('exerciseName').value = name;
+      document.getElementById('exerciseName').focus();
+    }
+  </script>
+</body>
+</html>

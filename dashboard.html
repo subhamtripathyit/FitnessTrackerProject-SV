@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FitTrack — Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="page-transition">
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container" style="max-width:100%; padding:0 24px;">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">FIT<span>TRACK</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="workouts.html">Workouts</a></li>
+          <li><a href="progress.html">Progress</a></li>
+          <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        </ul>
+        <a href="login.html" class="btn btn-primary nav-cta">Login</a>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- LAYOUT -->
+  <div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-nav">
+        <div class="sidebar-user">
+          <div class="user-avatar">JD</div>
+          <div>
+            <div class="user-name">John Doe</div>
+            <div class="user-plan">⚡ Pro Plan</div>
+          </div>
+        </div>
+
+        <div class="sidebar-section-label">Main</div>
+        <a href="dashboard.html" class="sidebar-link active"><span class="icon">📊</span> Overview</a>
+        <a href="workouts.html" class="sidebar-link"><span class="icon">🏋️</span> Workouts</a>
+        <a href="progress.html" class="sidebar-link"><span class="icon">📈</span> Progress</a>
+        <a href="#" class="sidebar-link"><span class="icon">🏆</span> PRs & Records</a>
+
+        <div class="sidebar-section-label">Tools</div>
+        <a href="#" class="sidebar-link"><span class="icon">🤖</span> AI Coach</a>
+        <a href="#" class="sidebar-link"><span class="icon">🗓️</span> Schedule</a>
+        <a href="#" class="sidebar-link"><span class="icon">🍎</span> Nutrition</a>
+        <a href="#" class="sidebar-link"><span class="icon">💤</span> Recovery</a>
+
+        <div class="sidebar-section-label">Account</div>
+        <a href="#" class="sidebar-link"><span class="icon">⚙️</span> Settings</a>
+        <a href="login.html" class="sidebar-link"><span class="icon">🚪</span> Logout</a>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+      <div style="margin-bottom:32px;">
+        <h1 style="font-family:'Orbitron',sans-serif; font-size:1.8rem; font-weight:900; margin-bottom:6px;">Good Morning, John 👋</h1>
+        <p style="color:var(--text-secondary); font-size:0.9rem;">You're on a <span style="color:var(--accent); font-weight:700;">21-day streak</span>. Don't break it!</p>
+      </div>
+
+      <!-- KPI CARDS -->
+      <div class="stats-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px,1fr));">
+        <div class="stat-card pulse">
+          <span class="stat-icon">🔥</span>
+          <div class="stat-value" data-target="21">0</div>
+          <div class="stat-label">Day Streak</div>
+          <span class="stat-change">Personal best!</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">⚡</span>
+          <div class="stat-value" data-target="3420">0</div>
+          <div class="stat-label">Calories This Week</div>
+          <span class="stat-change">+12%</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🏋️</span>
+          <div class="stat-value" data-target="148">0</div>
+          <div class="stat-label">Total Workouts</div>
+          <span class="stat-change">All time</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">⏱️</span>
+          <div class="stat-value" data-target="62">0</div>
+          <div class="stat-label">Avg. Duration (min)</div>
+          <span class="stat-change">This month</span>
+        </div>
+      </div>
+
+      <!-- WEEKLY ACTIVITY -->
+      <div class="glass-card" style="padding:28px; margin:30px 0;">
+        <h3 style="font-size:1rem; font-weight:700; margin-bottom:20px;">📅 Weekly Activity</h3>
+        <div class="weekly-grid" id="weeklyGrid"></div>
+      </div>
+
+      <!-- TWO COLUMNS -->
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-bottom:30px;">
+
+        <!-- PRs -->
+        <div class="glass-card" style="padding:28px;">
+          <h3 style="font-size:1rem; font-weight:700; margin-bottom:20px;">🏆 Personal Records</h3>
+          <div style="display:flex; flex-direction:column; gap:14px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; padding:12px 0; border-bottom:1px solid var(--glass-border);">
+              <div><div style="font-weight:600; font-size:0.9rem;">Bench Press</div><div style="color:var(--text-secondary);font-size:0.78rem;">Set 3 weeks ago</div></div>
+              <span style="font-family:'Orbitron',sans-serif; color:var(--accent); font-weight:700;">120 kg</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding:12px 0; border-bottom:1px solid var(--glass-border);">
+              <div><div style="font-weight:600; font-size:0.9rem;">Deadlift</div><div style="color:var(--text-secondary);font-size:0.78rem;">Set 1 week ago</div></div>
+              <span style="font-family:'Orbitron',sans-serif; color:var(--accent); font-weight:700;">180 kg</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding:12px 0; border-bottom:1px solid var(--glass-border);">
+              <div><div style="font-weight:600; font-size:0.9rem;">Squat</div><div style="color:var(--text-secondary);font-size:0.78rem;">Set 5 days ago</div></div>
+              <span style="font-family:'Orbitron',sans-serif; color:var(--accent); font-weight:700;">140 kg</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding:12px 0;">
+              <div><div style="font-weight:600; font-size:0.9rem;">OHP</div><div style="color:var(--text-secondary);font-size:0.78rem;">Set today!</div></div>
+              <span style="font-family:'Orbitron',sans-serif; color:var(--accent); font-weight:700;">80 kg</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI COACH -->
+        <div class="glass-card" style="padding:28px; border-color:rgba(0,217,245,0.2);">
+          <h3 style="font-size:1rem; font-weight:700; margin-bottom:8px;">🤖 AI Coach Tip</h3>
+          <p style="color:var(--text-secondary); font-size:0.82rem; margin-bottom:20px;">Personalized for you</p>
+          <div style="background:rgba(0,217,245,0.06); border:1px solid rgba(0,217,245,0.2); border-radius:12px; padding:20px; margin-bottom:16px;">
+            <p style="font-size:0.9rem; line-height:1.7; color:var(--text-primary);">💡 Based on your last 3 bench press sessions, your <strong>volume has plateaued</strong>. Try adding a 5th set with 70% of your 1RM this week to break through.</p>
+          </div>
+          <div style="background:rgba(0,245,160,0.06); border:1px solid rgba(0,245,160,0.2); border-radius:12px; padding:20px;">
+            <p style="font-size:0.9rem; line-height:1.7; color:var(--text-primary);">🔥 Your squat frequency has been excellent — <strong>3x/week</strong>. Consider a deload next week to maximize recovery and supercompensation.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- RECENT WORKOUTS -->
+      <div class="glass-card" style="padding:28px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+          <h3 style="font-size:1rem; font-weight:700;">📋 Recent Workouts</h3>
+          <a href="workouts.html" class="btn btn-outline" style="padding:8px 18px; font-size:0.82rem;">View All</a>
+        </div>
+        <div id="dashboardHistory" class="history-list"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    // Load workouts for dashboard
+    const workouts = JSON.parse(localStorage.getItem('fittrack_workouts') || '[]');
+    const dh = document.getElementById('dashboardHistory');
+    const recent = workouts.slice(-5).reverse();
+    if (recent.length === 0) {
+      dh.innerHTML = `<div class="empty-state"><div class="icon">🏋️</div><p>No workouts yet. <a href="workouts.html" style="color:var(--accent);">Log your first one!</a></p></div>`;
+    } else {
+      dh.innerHTML = recent.map(w => `
+        <div class="history-item">
+          <div class="history-item-left">
+            <div class="history-item-icon">🏋️</div>
+            <div>
+              <div class="history-item-name">${w.name}</div>
+              <div class="history-item-meta">${w.category} · ${w.date}</div>
+            </div>
+          </div>
+          <div class="history-item-right">
+            <div class="history-item-stat"><div class="val">${w.sets}</div><div class="key">Sets</div></div>
+            <div class="history-item-stat"><div class="val">${w.reps}</div><div class="key">Reps</div></div>
+            <div class="history-item-stat"><div class="val">${w.weight}kg</div><div class="key">Weight</div></div>
+          </div>
+        </div>`).join('');
+    }
+  </script>
+</body>
+</html>
